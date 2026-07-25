@@ -13,9 +13,9 @@ categories = ["memory-management", "no-std"]
 exclude = ["target"]
 
 [features]
-default = ["std"]
+default = ["std", "stable_deref_trait/default"]
 nightly = []
 std = []
 
 [dependencies]
-stable_deref_trait = "1.2"
+stable_deref_trait = { version = "1.2", default-features = false }
